@@ -87,6 +87,8 @@
 
 不要直接启动 `Kof97AIAssistClient.exe`，也不要单独移动 EXE、DLL 或 `data` 目录中的文件。
 
+录像人物图像从本地完整的 `kof97.zip` 读取。先启动奇趣或游聚可自动定位；未找到时按提示选择完整 ROM，成功后会记住路径。发布包只提供动作索引，不附带 ROM 或原图像资源包；缺少动作索引时请重新完整解压 FX97。
+
 ## 交流与反馈
 
 - 使用问题、经验交流和玩法分享请前往 [Discussions](https://github.com/ALittle-Cool/FX97/discussions)。
